@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+  margin: 0 auto;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.container {
+  max-width: 1440px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(212, 45%, 89%);
+}
+
+.block {
+  background-color: white;
+  width: 320px;
+  height: 499px;
+  border-radius: 20px;
+}
+
+.block-qr {
+  margin: 16px;
+  width: 288px;
+  height: 288px;
+  border-radius: 10px;
+  background-image: url("./images/image-qr-code.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.block-text {
+  text-align: center;
+}
+
+.block-text-title {
+  padding: 8px 22px 16px 22px;
+  font-size: 22px;
+  font-weight: 700;
+  color: hsl(218, 44%, 22%);
+}
+
+.block-text-p {
+  padding-left: 22px;
+  padding-right: 22px;
+  font-size: 15px;
+  font-weight: 400;
+  color: hsl(216, 15%, 48%);
+}
